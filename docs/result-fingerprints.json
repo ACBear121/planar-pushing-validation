@@ -1,0 +1,34 @@
+{
+  "reference_source": "Private verified experiment snapshot, commit 10b3e18c869aaecab3ef4b531a4475c691f82bce. Hashes refer to generated files, which are excluded from this public source tree. Exact hashes apply to the pinned Linux build; other compilers or CPU architectures may change floating-point rounding.",
+  "results": {
+    "scores_A.csv": "731afcc3f20c437246fb9b8e690b6dc4ebd707e46209335b3a25c103ca00afee",
+    "qc_A.csv": "aad4414463d6cbd9345c1b20803d4e5f862f719b387d03b26775bca1c1a842eb",
+    "scores_B.csv": "d2690783af77020d7c628aec8f883d915e69e72acfea6e6e4e5af652fbfbddd5",
+    "qc_B.csv": "47148831619adcb4eaccd0a939dac0b7ba10ea91439e7654651cbc4bcbca25b7",
+    "scores_E.csv": "0bff4781d60ff9cca92c465771619b46440b11940956a71d5e3962a2f2e8b9f6",
+    "qc_E.csv": "024f19e21739264f4ee34a9c1ef2903a0a0e2c4021335c5cd444366c765d26cc",
+    "scores_C.csv": "c051fb2bf549177e399fd5f992289bba9e09a1d802e0f178c2b4c9092f9c4631",
+    "qc_C.csv": "1a720a570b332a0c2b890ba80db0fcf1b010229fe5220614bb9b458e832d9007",
+    "scores_D.csv": "826c05553674b072d01b7ee2cf003af2ed2b627984fbe437f30dca3dd5fb670b",
+    "qc_D.csv": "48085064e430250a57cd0bc1e2ab43112f15af3638fe71148681d61412e56276",
+    "floor_grid.csv": "4996d4808381421fd963857e15ae7ff2f6b4cfb7eb964c830e46e46fa0d98c15",
+    "tip_grid.csv": "acc089454b6f0205e269fb09b5c1baa4c4d232ffd7542151c38753273a4cedb7",
+    "friction/sensitivity.csv": "94adbdf68ab498284ca0f19ab35639b5fa631c688db882554fb9e214942d4729",
+    "friction/actions.csv": "506d500b2970f0ae0f224cca06defc4ffc90fd72298c32998de939eacc5c4877",
+    "units/unit_summary.csv": "95e60098c0c6f71493020de1740d2dcd37207febd0477dbac81ff4f1da122c4a",
+    "analysis/conditions_E.csv": "c7796f9de615cbf8f85a48d977b414f199185103e618ebbefaaa6baf670660da",
+    "analysis/conditions_C.csv": "afc26ea91fd88a7477a9477659382e8136c119268475ee5b0183d263e332ecf9",
+    "analysis/conditions_D.csv": "a4cc1bce2441b90d89c729e8fd0777f00a8b8087367c6a4ea2777d177af52477"
+  },
+  "historical": {
+    "evaluate_summary.csv": "adfbcfc5b1d7f9c59c0e4f9889554697c13a62ee5a6331cdefcae755dde026fe",
+    "evaluate_trials.csv": "714ff55cfd3baf35fd0fa3952a5da29533096953440cfd9f32264b826e8e9c89",
+    "frozen_fit.json": "297fb074a214493cc496b0df3130646172a05b0bbd3500d733ec7dc0dc390113",
+    "new_fit_grid.csv": "ff2634f6f8e8b961d53d590adf70368f229cb9a2f9415f453d463ada1c8fe5ad",
+    "new_fit_trials.csv": "2ebc0ccd14749fc2e496dd300280b931b06bce1a0bb1ec110486e4e3bcc050d1",
+    "sensitivity_summary.csv": "625e79af60afd45e325e1114c197d81c877a6d555e95aefffb85ad37d3be6eb7",
+    "sensitivity_trials.csv": "1a474ef6b1f843346d1bf9cbf16653445b3ee30940b61a5936c9b18c3f392b26"
+  },
+  "source_trials_sha256": "815bcb3f5d34e2fdbcedadb75cad56539ac7b1c31c142416d15779b1c8f972b6",
+  "history_trials_sha256": "bea7ff2972e70ca0ed53df2eb0e9dbf88a21bb1ec901a950e224dedec59d930c"
+}

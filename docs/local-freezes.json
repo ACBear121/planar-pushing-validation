@@ -1,0 +1,31 @@
+{
+  "provenance_scope": "Local Git history and fingerprints; no independent timestamp or authenticated author signature.",
+  "sampling_commit": "363736d5d5574343920164d28169e4e96f24a071",
+  "sampling_allocation_sha256": "8bca36db24c19c5ccd62994e7b1bbccd905c43100f8c1e2dddc1320bd5df71ab",
+  "study_locks": [
+    {
+      "stage": "prespecification",
+      "commit": "4d0a662b0b4241c352255383db9ab5e235e75840",
+      "tree": "1e2da190595734a12abd4f4458e90b55bb33e1bd",
+      "parent": null
+    },
+    {
+      "stage": "pre-C model and F estimate",
+      "commit": "792200d5bc09771122f6cfa06d980d44f360578e",
+      "tree": "5b2284985b6bd22566f2d9251aa7057831830226",
+      "parent": "4d0a662b0b4241c352255383db9ab5e235e75840"
+    },
+    {
+      "stage": "authorization to open C",
+      "commit": "ece92c2d79d925d1ef0126e7a067644e5f046984",
+      "tree": "b9f133f8dffb76f0b7748b9a9d2abb1aebb5fc45",
+      "parent": "792200d5bc09771122f6cfa06d980d44f360578e"
+    },
+    {
+      "stage": "authorization to open D with selected model",
+      "commit": "c46e548afc6fa2046f5ed333a0e0d222fd3409d3",
+      "tree": "3b4ff75844fea71b432d5b1b37d985444550f116",
+      "parent": "ece92c2d79d925d1ef0126e7a067644e5f046984"
+    }
+  ]
+}

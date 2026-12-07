@@ -1,0 +1,19 @@
+# Additional versions present in the execution environment.
+absl-py==2.5.1
+contourpy==1.3.3
+cycler==0.12.1
+etils==1.15.0
+fonttools==4.61.1
+glfw==2.11.0
+kiwisolver==1.4.9
+packaging==26.4
+Pillow==13.0.0
+PyOpenGL==3.1.10
+pyparsing==3.3.2
+python-dateutil==4.0.0
+pytz==2026.6
+typing_extensions==4.16.0
+tzdata==2026.6
+# Indirect runtime dependencies resolved and tested in a clean virtual environment.
+fsspec==2026.9.0
+zipp==4.1.2

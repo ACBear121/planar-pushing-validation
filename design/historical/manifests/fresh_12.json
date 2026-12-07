@@ -1,0 +1,134 @@
+[
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=0.200_rep=0007.json",
+    "bytes": 109190,
+    "crc32": "f50001fa",
+    "sha256": "71c513e60a2d4099320cab02f2dd28dd7dd869b8a9abdfc1a260a2b74c3df450",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=0.200_rep=0007.json",
+    "file_size": 109190,
+    "compress_size": 17971,
+    "header_offset": 196420440,
+    "CRC": 4110418426
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=0.200_rep=0047.json",
+    "bytes": 113806,
+    "crc32": "04c6b344",
+    "sha256": "204331a4eb7b8b90098a5f411319584df3c5bb1fe35470861a9ddf79c1f39b6a",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=0.200_rep=0047.json",
+    "file_size": 113806,
+    "compress_size": 18300,
+    "header_offset": 203208309,
+    "CRC": 80130884
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=0.200_rep=0087.json",
+    "bytes": 112358,
+    "crc32": "ad53a873",
+    "sha256": "26c1b68cb6ef3ae3255b37d56775ab812988064ec294d06a4375b60724b9799a",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=0.200_rep=0087.json",
+    "file_size": 112358,
+    "compress_size": 18403,
+    "header_offset": 443225382,
+    "CRC": 2907940979
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=-0.200_rep=0007.json",
+    "bytes": 110216,
+    "crc32": "f77a6256",
+    "sha256": "b160a2142134c45810c7f7759569cb2d09206aefe72248da6c457754ccc0f65f",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=-0.200_rep=0007.json",
+    "file_size": 110216,
+    "compress_size": 18264,
+    "header_offset": 28957684,
+    "CRC": 4151992918
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=-0.200_rep=0047.json",
+    "bytes": 114086,
+    "crc32": "92a147d9",
+    "sha256": "8764c5f258337917a1bc64feabcd06ce1920110b3dba5b13b20b85c03bfd163f",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=-0.200_rep=0047.json",
+    "file_size": 114086,
+    "compress_size": 18763,
+    "header_offset": 527614915,
+    "CRC": 2460043225
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=-0.200_rep=0087.json",
+    "bytes": 108438,
+    "crc32": "7e2661de",
+    "sha256": "9ca2d7fc3fc5c9b6d8caf48df7a663e59a95730354905dac9dc786d2a3156e5b",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.500_t=-0.200_rep=0087.json",
+    "file_size": 108438,
+    "compress_size": 18144,
+    "header_offset": 445148878,
+    "CRC": 2116444638
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.300_t=0.600_rep=0007.json",
+    "bytes": 105519,
+    "crc32": "dd200c27",
+    "sha256": "388747b8c3ead6affab0e39668070c0de8f18c0e41a95dc9887b05accdf9cb9a",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.300_t=0.600_rep=0007.json",
+    "file_size": 105519,
+    "compress_size": 17329,
+    "header_offset": 198511684,
+    "CRC": 3709864999
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.300_t=0.600_rep=0047.json",
+    "bytes": 113485,
+    "crc32": "2c6fe791",
+    "sha256": "d253a95034455859fccfd2b8fae32d379f0a65ea7f2bca284bc0f6f5a36a8d83",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.300_t=0.600_rep=0047.json",
+    "file_size": 113485,
+    "compress_size": 18704,
+    "header_offset": 105222420,
+    "CRC": 745531281
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.300_t=0.600_rep=0087.json",
+    "bytes": 114810,
+    "crc32": "7b41d9d0",
+    "sha256": "6b4df9e1da9ec1e456763088ad9129753145fe901b4e4ada275d24418535819c",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.300_t=0.600_rep=0087.json",
+    "file_size": 114810,
+    "compress_size": 18529,
+    "header_offset": 300180925,
+    "CRC": 2067913168
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.700_t=-0.600_rep=0007.json",
+    "bytes": 110813,
+    "crc32": "31a89124",
+    "sha256": "265b126c5c49e3f89c072ce81ff60805e9f10838f520d8e8b0b3dbdeab181233",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.700_t=-0.600_rep=0007.json",
+    "file_size": 110813,
+    "compress_size": 18075,
+    "header_offset": 208711106,
+    "CRC": 833130788
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.700_t=-0.600_rep=0047.json",
+    "bytes": 112051,
+    "crc32": "a27f4f7a",
+    "sha256": "da72486537170dc45ff4cbb1b24654e7319f14576c5c33ec7cc048219ccca011",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.700_t=-0.600_rep=0047.json",
+    "file_size": 112051,
+    "compress_size": 18350,
+    "header_offset": 365185632,
+    "CRC": 2726252410
+  },
+  {
+    "archive_member": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.700_t=-0.600_rep=0087.json",
+    "bytes": 105187,
+    "crc32": "b40d48a7",
+    "sha256": "4611195068bf2e886b9d1cacf4876ee0e675f724ada87a53dd975b8673a23258",
+    "name": "rect1_json/motion_surface=plywood_shape=rect1_a=0_v=20_i=0.000_s=0.700_t=-0.600_rep=0087.json",
+    "file_size": 105187,
+    "compress_size": 17264,
+    "header_offset": 505889024,
+    "CRC": 3020769447
+  }
+]

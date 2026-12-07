@@ -1,0 +1,91 @@
+{
+  "role": "exploratory secondary sensitivity after D outcomes, never evaluated on C or D",
+  "split": "E",
+  "unique_actions": 8,
+  "trials": 776,
+  "model": "box",
+  "floor_mu": 0.25,
+  "tip_mu": 0.222507,
+  "primary_quantities": [
+    "mean endpoint loss across eight equally weighted conditions",
+    "force-vector RMSE",
+    "signed & amplitude yaw/lateral biases",
+    "absolute yaw/lateral errors",
+    "raw TP FP FN TN"
+  ],
+  "assumptions": [
+    "magnitude of each perturbation is a scenario, not an instrument tolerance measurement",
+    "registration offsets apply to the whole rod path in initial square-frame axes while preserving velocities",
+    "yaw offset biases only initial simulated object orientation; standardized score axes use each trace's own initial yaw",
+    "body inertia tensor about COM is fixed; COM perturbation changes its location only",
+    "all 13 scenarios selected before reading outcomes of any perturbed scenario; E baseline outcomes were known, also D outcomes of main experiment",
+    "no joint combinations, no calibration on E, no ranking to choose a model, no C or D re-evaluation"
+  ],
+  "variants": [
+    {
+      "name": "baseline",
+      "parameter": "none",
+      "delta": 0
+    },
+    {
+      "name": "radius_mm_minus",
+      "parameter": "radius_mm",
+      "delta": -0.25
+    },
+    {
+      "name": "radius_mm_plus",
+      "parameter": "radius_mm",
+      "delta": 0.25
+    },
+    {
+      "name": "tip_normal_mm_minus",
+      "parameter": "tip_normal_mm",
+      "delta": -0.5
+    },
+    {
+      "name": "tip_normal_mm_plus",
+      "parameter": "tip_normal_mm",
+      "delta": 0.5
+    },
+    {
+      "name": "tip_tangent_mm_minus",
+      "parameter": "tip_tangent_mm",
+      "delta": -0.5
+    },
+    {
+      "name": "tip_tangent_mm_plus",
+      "parameter": "tip_tangent_mm",
+      "delta": 0.5
+    },
+    {
+      "name": "initial_yaw_deg_minus",
+      "parameter": "initial_yaw_deg",
+      "delta": -0.5
+    },
+    {
+      "name": "initial_yaw_deg_plus",
+      "parameter": "initial_yaw_deg",
+      "delta": 0.5
+    },
+    {
+      "name": "com_x_mm_minus",
+      "parameter": "com_x_mm",
+      "delta": -1.0
+    },
+    {
+      "name": "com_x_mm_plus",
+      "parameter": "com_x_mm",
+      "delta": 1.0
+    },
+    {
+      "name": "com_y_mm_minus",
+      "parameter": "com_y_mm",
+      "delta": -1.0
+    },
+    {
+      "name": "com_y_mm_plus",
+      "parameter": "com_y_mm",
+      "delta": 1.0
+    }
+  ]
+}

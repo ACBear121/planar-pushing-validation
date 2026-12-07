@@ -1,0 +1,10 @@
+{
+  "rect1_zip": "https://dl.dropboxusercontent.com/s/5h3dsjorbrpmjqh/rect1_json.zip",
+  "known_bad": "https://dl.dropboxusercontent.com/s/buolrd3y9v3x31l/unreliable_files.txt",
+  "record_names_covered": 34100,
+  "metadata_only_files": {
+    "archive_member_names.txt.gz": "0074d252c7b8f4b38201863687378d6c1a46e62dad645b1ebdcb11d2fa2d5bb8",
+    "historical_actions.csv": "d335f2acdf0a6a708978b17966f1587f853e0bc96613095541faca7d24f2f539",
+    "unreliable_files.txt": "b271a915b4e9ec0d43c4a07683ec8a70a67f77841b39f193190b50fc3149a0f8"
+  }
+}

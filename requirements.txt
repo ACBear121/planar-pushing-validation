@@ -1,0 +1,8 @@
+# Python 3.12.16 on Linux. Core analysis packages as run.
+-c constraints.txt
+mujoco==3.3.7
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+pandas==2.2.3
+XlsxWriter==3.2.9

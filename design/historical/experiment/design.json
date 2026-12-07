@@ -1,0 +1,14 @@
+{
+  "title": "New-action calibration of effective pusher-block friction",
+  "source": "MIT MCube rect1_json repeated actions (ICRA 2017 modelling validation set). This protocol was saved before reading new traces.",
+  "material": "rect1 steel block on plywood; edge 0; identical nominal speed and acceleration to the existing study",
+  "train_targets_s_t": [[0.5, 0.4], [0.5, -0.4], [0.2, 0.7], [0.8, -0.7]],
+  "fresh_test_targets_s_t": [[0.5, 0.2], [0.5, -0.2], [0.3, 0.6], [0.7, -0.6]],
+  "action_selection": "If a listed pair is unavailable, choose unused, nonzero-angle nearest available pair by squared Euclidean distance in (s,t), with signed-angle match; ties broken by s then t. Exclude all original train and test action pairs. Resolve train targets first, fresh targets second.",
+  "repetitions": "7,47,87 per pair. If missing, use ranks nearest 10%,50%,90% inclusive of available sorted repetition indices, keeping distinct records.",
+  "foreknown": "Original 24 runs and their prior diagnostics have been seen. They are retrospective paired checks, not new blind trials.",
+  "baseline": {"floor_mu": 0.25, "tip_mu": 0.25},
+  "fit": {"fixed_floor_mu": 0.25, "grid_from": 0.05, "grid_to": 1.0, "step": 0.05, "objective": "mean across calibration trials of ((sim_lateral-real_lateral)/2mm)^2 + (wrap(sim_yaw-real_yaw)/3deg)^2; endpoint statistics use the unchanged verify.py initial and final 10-sample medians", "ties": "At absolute numerical tolerance 1e-12 take the candidate nearest 0.25, then the lower coefficient."},
+  "frozen": "Keep all non-tip model coefficients, shape, step, controls, input alignment, original force/pose metrics, pass thresholds unchanged.",
+  "evaluation": "Freeze selected tip coefficient before scoring new validation traces or recomputing original 24. Baseline and selected scored on same trials. Main outcomes: mean normalized lateral/yaw loss + false positive, false negative and total pass/fail confusion counts. Report force RMSE and final position/yaw metrics, per-trial signed placement quantities and coefficient sensitivity on calibration. Descriptive only."
+}
